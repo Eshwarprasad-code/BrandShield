@@ -212,5 +212,3 @@ redirect-following, etc.).
   network error) are reported in the API response's `sources` field
   (`{ enabled, available, matched }` per source) but the extension UI
   doesn't currently surface that to the user, only the derived score/status.
-
-## License

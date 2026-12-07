@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>BrandShield — Site blocked</title>
+<link rel="stylesheet" href="styles.css" />
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0b0f14;
+    font-family: system-ui, sans-serif;
+    color: #f9fafb;
+  }
+  .card {
+    max-width: 520px;
+    width: calc(100% - 48px);
+    background: #111827;
+    border: 1px solid #7f1d1d;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  }
+  .badge {
+    display: inline-block;
+    background: #7f1d1d;
+    color: #fecaca;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  .url {
+    font-family: ui-monospace, monospace;
+    font-size: 13px;
+    color: #fca5a5;
+    word-break: break-all;
+    background: #1f2937;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin: 10px 0 16px;
+  }
+  ul.reasons {
+    margin: 0 0 20px;
+    padding-left: 18px;
+    font-size: 13px;
+    color: #d1d5db;
+  }
+  ul.reasons li { margin-bottom: 4px; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; }
+  button {
+    flex: 1;
+    min-width: 160px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1px solid #374151;
+    cursor: pointer;
+    font-size: 14px;
+    color: #e5e7eb;
+  }
+  #safeBtn { background: #14532d; border-color: #14532d; font-weight: 600; }
+  #proceedBtn { background: #1f2937; }
+  .fineprint { margin-top: 14px; font-size: 11px; color: #6b7280; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">DANGEROUS SITE</span>
+    <h1>BrandShield blocked this page</h1>
+    <div id="url" class="url"></div>
+    <div id="safetyLine" style="font-size:13px;color:#d1d5db;margin-bottom:10px;"></div>
+    <ul id="reasons" class="reasons"></ul>
+    <div class="row">
+      <button id="safeBtn">Take me back to safety</button>
+      <button id="proceedBtn">Proceed anyway (not recommended)</button>
+    </div>
+    <div class="fineprint">
+      This page is shown by the BrandShield extension itself, not the website
+      you visited, so a malicious page's own script cannot dismiss or alter
+      it (unlike the in-page overlay used for lower-risk warnings).
+    </div>
+  </div>
+  <script src="warning.js"></script>
+</body>
+</html>
